@@ -1,0 +1,8 @@
+/build/
+/cmake-build-*/
+CMakeUserPresets.json
+*.user
+*.autosave
+.qtc_clangd/
+compile_commands.json
+.cache/
